@@ -1,0 +1,1538 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index 251e7fd..09e7963 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -486,7 +486,7 @@ dependencies = [
+  "io-lifetimes",
+  "ipnet",
+  "maybe-owned",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "rustix-linux-procfs",
+  "windows-sys 0.59.0",
+  "winx",
+@@ -501,7 +501,7 @@ dependencies = [
+  "cap-primitives",
+  "io-extras",
+  "io-lifetimes",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+ ]
+ 
+ [[package]]
+@@ -633,9 +633,9 @@ dependencies = [
+ 
+ [[package]]
+ name = "clipboard-win"
+-version = "5.4.1"
++version = "5.4.3"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "bde03770d3df201d4fb868f2c9c59e66a3e4e2bd06692a0fe701e7103c7e84d4"
++checksum = "052af7878466feccda12ba7a6a67d019d712f296809559b47c12c8cc196d3a9a"
+ dependencies = [
+  "error-code",
+ ]
+@@ -1420,7 +1420,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "94e7099f6313ecacbe1256e8ff9d617b75d1bcb16a6fddef94866d225a01a14a"
+ dependencies = [
+  "io-lifetimes",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "windows-sys 0.59.0",
+ ]
+ 
+@@ -1430,7 +1430,7 @@ version = "1.1.0"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "7e72ed92b67c146290f88e9c89d60ca163ea417a446f61ffd7b72df3e7f1dfd5"
+ dependencies = [
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "windows-sys 0.61.2",
+ ]
+ 
+@@ -1514,7 +1514,7 @@ version = "1.1.0"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "1bd49230192a3797a9a4d6abe9b3eed6f7fa4c8a8a4947977c6f80025f92cbd8"
+ dependencies = [
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "windows-link",
+ ]
+ 
+@@ -1880,7 +1880,7 @@ dependencies = [
+  "objc2-foundation 0.3.2",
+  "png",
+  "pollster",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "serde",
+  "serde_json",
+  "sha1",
+@@ -1992,7 +1992,7 @@ dependencies = [
+  "png",
+  "pollster",
+  "rayon",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "serde",
+  "serde_json",
+  "sha1",
+@@ -2052,7 +2052,7 @@ dependencies = [
+  "naga",
+  "png",
+  "pollster",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "serde",
+  "serde_json",
+  "sha1",
+@@ -2391,7 +2391,7 @@ dependencies = [
+  "minisign-verify",
+  "os_pipe",
+  "png",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "semver",
+  "serde",
+  "serde_json",
+@@ -2523,7 +2523,7 @@ dependencies = [
+  "horizon-world",
+  "libc",
+  "log",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "serde_json",
+  "sha2",
+  "tempfile",
+@@ -2898,7 +2898,7 @@ dependencies = [
+  "log",
+  "lz4_flex",
+  "postcard",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "serde",
+  "serde_json",
+  "sha2",
+@@ -3305,9 +3305,9 @@ checksum = "09edd9e8b54e49e587e4f6295a7d29c3ea94d469cb40ab8ca70b288248a81db2"
+ 
+ [[package]]
+ name = "libc"
+-version = "0.2.190"
++version = "0.2.191"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "ce5d3ddc6d3fa000eb1536d85e147bfe31aacaba692ed6a876f95cb7c855be78"
++checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+ 
+ [[package]]
+ name = "libloading"
+@@ -3522,14 +3522,14 @@ version = "0.6.6"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "57804b2c9b69967f1536a56f86297e367a33b19e98852ed624b84551cdbc0d90"
+ dependencies = [
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+ ]
+ 
+ [[package]]
+ name = "memmap2"
+-version = "0.9.11"
++version = "0.9.12"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "d1219ed1b7f229ee7104d281dd01d6802fe28bb6e95d292942c4daacdeb798c0"
++checksum = "6b0ca1155a9ecc25aa12e8313a119f32edf0255fea2f44839c4ac0a12b2ac157"
+ dependencies = [
+  "libc",
+ ]
+@@ -3599,9 +3599,9 @@ dependencies = [
+ 
+ [[package]]
+ name = "mio"
+-version = "1.2.4"
++version = "1.2.5"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "1788edb87fdc09c7e26304471e2f5be8cdefb1b6930d6e3985fc02ff53bf86ee"
++checksum = "20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a"
+ dependencies = [
+  "libc",
+  "log",
+@@ -4522,7 +4522,7 @@ dependencies = [
+  "concurrent-queue",
+  "hermit-abi",
+  "pin-project-lite",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "windows-sys 0.61.2",
+ ]
+ 
+@@ -5152,9 +5152,9 @@ dependencies = [
+ 
+ [[package]]
+ name = "rustix"
+-version = "1.1.5"
++version = "1.1.6"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "891efababe418670775f199f0d233d84843c227a0949a883ce15b37c78d6629d"
++checksum = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
+ dependencies = [
+  "bitflags 2.13.2",
+  "errno",
+@@ -5170,7 +5170,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "2fc84bf7e9aa16c4f2c758f27412dc9841341e16aa682d9c7ac308fe3ee12056"
+ dependencies = [
+  "once_cell",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+ ]
+ 
+ [[package]]
+@@ -5713,7 +5713,7 @@ dependencies = [
+  "fastrand",
+  "getrandom 0.4.3",
+  "once_cell",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "windows-sys 0.61.2",
+ ]
+ 
+@@ -6259,7 +6259,7 @@ dependencies = [
+  "postcard",
+  "pulley-interpreter",
+  "rayon",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "serde",
+  "serde_derive",
+  "smallvec",
+@@ -6358,7 +6358,7 @@ checksum = "6326d47c759c0478489a034f1282a6f516ce97594f9af785539697d03add17ec"
+ dependencies = [
+  "cc",
+  "libc",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "wasmtime-environ",
+  "wasmtime-internal-versioned-export-macros",
+  "windows-sys 0.61.2",
+@@ -6438,7 +6438,7 @@ checksum = "38a91b4eaddff87b1cd1074985e3713da4af2c49742d1b356b2c01670a67a078"
+ dependencies = [
+  "cc",
+  "downcast-rs",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "scoped-tls",
+  "smallvec",
+  "wayland-sys",
+@@ -6451,7 +6451,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "e3c36a0f861ad76d0901f2800b46321410d9f73f2ea88aac0650d86c32688073"
+ dependencies = [
+  "bitflags 2.13.2",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "wayland-backend",
+  "wayland-scanner",
+ ]
+@@ -6473,7 +6473,7 @@ version = "0.31.14"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "4a52d18780be9b1314328a3de5f930b73d2200112e3849ca6cb11822793fb34d"
+ dependencies = [
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "wayland-client",
+  "xcursor",
+ ]
+@@ -6595,9 +6595,9 @@ checksum = "a28ac98ddc8b9274cb41bb4d9d4d5c425b6020c50c46f25559911905610b4a88"
+ 
+ [[package]]
+ name = "wgpu"
+-version = "30.0.1"
++version = "30.0.2"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "527ccdf43dd5b2e8676eed9984ce00e2bbb0a1b85b70c1969dcb6cd2eb55ab9e"
++checksum = "146fc3d654250e6207921a66c87534c621bc886c70df83dcf466c1d66813810e"
+ dependencies = [
+  "arrayvec",
+  "bitflags 2.13.2",
+@@ -6625,9 +6625,9 @@ dependencies = [
+ 
+ [[package]]
+ name = "wgpu-core"
+-version = "30.0.1"
++version = "30.0.2"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "14c018fce9b6270aa203c2fdd56f3cce996713534bd757e4ea58c8560b121f14"
++checksum = "ad661da2ee99f208c30090b585284b2ab5b8bf2358ddf2d2215592808ec62f1a"
+ dependencies = [
+  "arrayvec",
+  "bit-set",
+@@ -6677,9 +6677,9 @@ dependencies = [
+ 
+ [[package]]
+ name = "wgpu-core-deps-windows-linux-android"
+-version = "30.0.1"
++version = "30.0.2"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "7586165fd5f6d881cb9ce4bb71f40d6caab2c0f1837e3fc1d9788a197fb6004f"
++checksum = "1331b08fa2362c5d454eccc4448e6e4f01eccfea569a00e310adbfc4415f2bdc"
+ dependencies = [
+  "wgpu-hal",
+ ]
+@@ -7187,14 +7187,14 @@ dependencies = [
+ 
+ [[package]]
+ name = "wl-clipboard-rs"
+-version = "0.9.4"
++version = "0.9.5"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "4d7888ccd4896447b2d14d3a9350a85df2aeb6f181e2e7a31349d104ac46cac1"
++checksum = "959c7ac3b8afde864f7a7448ac16f29b2b83350b7eccbf77fb781c3999aa6848"
+ dependencies = [
+  "libc",
+  "log",
+  "os_pipe",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "thiserror 2.0.21",
+  "tree_magic_mini",
+  "wayland-backend",
+@@ -7231,7 +7231,7 @@ dependencies = [
+  "libc",
+  "libloading",
+  "once_cell",
+- "rustix 1.1.5",
++ "rustix 1.1.6",
+  "x11rb-protocol",
+ ]
+ 
+diff --git a/Cargo.toml b/Cargo.toml
+index cbb0e5e..1c812e8 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -165,7 +165,9 @@ opt-level = 3
+ opt-level = 3
+ 
+ [profile.release]
+-lto = "thin"
++# Fat LTO for the Switch 2 build: the whole program, std included, optimised as one unit.
++lto = "fat"
++opt-level = 3
+ codegen-units = 1
+ 
+ # Optimized but quick-to-link builds for iteration: cargo build --profile fast
+diff --git a/crates/horizon-client-render/src/gfx.rs b/crates/horizon-client-render/src/gfx.rs
+index 8be70ed..f649506 100644
+--- a/crates/horizon-client-render/src/gfx.rs
++++ b/crates/horizon-client-render/src/gfx.rs
+@@ -2427,6 +2427,24 @@ impl Renderer {
+         let (config, present_modes, hdr_output) = if let Some((config, caps)) = configured {
+             let hdr_output = hdr::output(&caps);
+             if previous.is_none() {
++                // What the driver offers, to see why HDR is or is not available.
++                log::info!(
++                    "Horizon renderer: surface formats {:?}, present modes {:?}",
++                    caps.formats,
++                    caps.present_modes
++                );
++                for format in [
++                    wgpu::TextureFormat::Bgra8Unorm,
++                    wgpu::TextureFormat::Rgba8Unorm,
++                    wgpu::TextureFormat::Rgb10a2Unorm,
++                    wgpu::TextureFormat::Rgba16Float,
++                ] {
++                    log::info!(
++                        "Horizon renderer: colour spaces for {:?}: {:?}",
++                        format,
++                        caps.color_spaces(format)
++                    );
++                }
+                 log::info!(
+                     "Horizon renderer: HDR output {}",
+                     hdr_output.map_or("not offered by this display", hdr::Output::name)
+diff --git a/crates/horizon-client-render/src/gfx/hdr.rs b/crates/horizon-client-render/src/gfx/hdr.rs
+index 2d5a313..4ac2cbc 100644
+--- a/crates/horizon-client-render/src/gfx/hdr.rs
++++ b/crates/horizon-client-render/src/gfx/hdr.rs
+@@ -192,6 +192,13 @@ pub fn output(caps: &wgpu::SurfaceCapabilities) -> Option<Output> {
+     pick(caps, std::env::var("HORIZON_HDR_OUTPUT").ok().as_deref())
+ }
+ fn pick(caps: &wgpu::SurfaceCapabilities, only: Option<&str>) -> Option<Output> {
++    // `HORIZON_HDR_FORCE=pq` or `scrgb` offers that output whether or not the driver lists it,
++    // for a console whose driver may support it without saying so.
++    if let Some(forced) = std::env::var("HORIZON_HDR_FORCE").ok().as_deref()
++        && let Some(output) = named(Some(forced))
++    {
++        return Some(output);
++    }
+     NAMES
+         .into_iter()
+         .filter(|(_, name)| only.is_none_or(|o| o == *name))
+diff --git a/crates/horizon-client-render/src/gfx/surface_setup.rs b/crates/horizon-client-render/src/gfx/surface_setup.rs
+index 9a1482c..ba0f496 100644
+--- a/crates/horizon-client-render/src/gfx/surface_setup.rs
++++ b/crates/horizon-client-render/src/gfx/surface_setup.rs
+@@ -179,6 +179,8 @@ pub(super) async fn open_adapter(
+                 | wgpu::Features::TEXTURE_ATOMIC
+                 | wgpu::Features::FLOAT32_FILTERABLE));
+     let driver = format!("{} {}", info.driver, info.driver_info);
++    // Everything the adapter offers, so a log shows what the GPU could do beyond what is asked.
++    startup_step(format_args!("the adapter offers features [{:?}]", adapter.features()));
+     startup_step(format_args!(
+         "requesting the device (driver {}) with features [{features}] and the adapter's \
+          limits (buffers up to {} bytes, storage bindings up to {} bytes, {} texture layers)",
+diff --git a/crates/horizon-client-render/src/graphics.rs b/crates/horizon-client-render/src/graphics.rs
+index f5c950d..5037457 100644
+--- a/crates/horizon-client-render/src/graphics.rs
++++ b/crates/horizon-client-render/src/graphics.rs
+@@ -975,20 +975,17 @@ impl Default for Graphics {
+             far_detail: FarDetail::Full,
+             blue_map: crate::bluemap::Settings::default(),
+             cave_culling: true,
+-            gpu_culling: GpuCullingMode::Off,
+-            // On the Switch, mobs and items behind walls are neither animated nor drawn: their
+-            // skinning took 2-3 ms of the GPU's frame in a normal world (RUN 46).
+-            entity_culling: if cfg!(target_os = "horizon") {
+-                EntityCullingMode::Synchronous
++            // Auto on the Switch 2: the GPU takes over culling work the CPU would do.
++            gpu_culling: if cfg!(target_os = "horizon") {
++                GpuCullingMode::Auto
+             } else {
+-                EntityCullingMode::Off
++                GpuCullingMode::Off
+             },
++            // Off on the Switch 2 too: its GPU has room to skin what is behind walls, and the
++            // culling cost the CPU, which is what limits it (14 ms of CPU against 6 ms of GPU).
++            entity_culling: EntityCullingMode::Off,
+             entity_culling_precheck: 64,
+-            particle_culling: if cfg!(target_os = "horizon") {
+-                ParticleCullingMode::Asynchronous
+-            } else {
+-                ParticleCullingMode::Off
+-            },
++            particle_culling: ParticleCullingMode::Off,
+             leaf_culling: LeafCullingMode::Off,
+             opaque_ice: false,
+             cache_shulker_boxes: false,
+@@ -1010,11 +1007,18 @@ impl Default for Graphics {
+             present_mode: PresentMode::Auto,
+             pacing: Pacing::Efficient,
+             workers: 0,
+-            parallel_tick: ParallelTickMode::Off,
++            // The Switch 2 has six cores: Auto shares a heavy server tick among them.
++            parallel_tick: if cfg!(target_os = "horizon") {
++                ParallelTickMode::Auto
++            } else {
++                ParallelTickMode::Off
++            },
+             overlay: Overlay::Off,
+-            resolution_scale: 100,
+-            dynamic_resolution: false,
+-            target_fps: 60,
++            // The Switch 2 renders at 1080p and lets the scale fall toward 60% in a scene the GPU
++            // cannot draw in time for `target_fps`, so frames keep near 120.
++            resolution_scale: if cfg!(target_os = "horizon") { 60 } else { 100 },
++            dynamic_resolution: cfg!(target_os = "horizon"),
++            target_fps: if cfg!(target_os = "horizon") { 120 } else { 60 },
+             fxaa: false,
+             taa: false,
+             msaa4x: false,
+diff --git a/crates/horizon-client-render/src/options_file.rs b/crates/horizon-client-render/src/options_file.rs
+index 10fd463..39f6141 100644
+--- a/crates/horizon-client-render/src/options_file.rs
++++ b/crates/horizon-client-render/src/options_file.rs
+@@ -91,17 +91,17 @@ const GRAPHICS_PRESET: &[&str] = &["fast", "fancy", "fabulous", "custom"];
+ /// view distance tops out at 127 anyway.
+ #[cfg(not(target_os = "horizon"))]
+ pub const MAX_RENDER_DISTANCE: i32 = 128;
+-/// On the Switch, 12 (vanilla's default): its ~3 GiB heap holds the CPU's and the GPU's memory
+-/// alike, and at 30 a world filled it within five minutes and the GPU device was lost.
++/// On the Switch 2, 24: the heap is 8.7 GiB (the Switch 1's was about 3 GiB, where 30 filled it
++/// within five minutes and the GPU device was lost). The default stays vanilla's 12.
+ #[cfg(target_os = "horizon")]
+-pub const MAX_RENDER_DISTANCE: i32 = 12;
++pub const MAX_RENDER_DISTANCE: i32 = 24;
+ /// Simulation distance's cap: vanilla's 32.
+ #[cfg(not(target_os = "horizon"))]
+ pub const MAX_SIMULATION_DISTANCE: i32 = 32;
+-/// On the Switch, 12 as the render distance: the server keeps and ticks every chunk within it, in
+-/// the same heap.
++/// On the Switch 2, 24 as the render distance: the server keeps and ticks every chunk within it,
++/// in the same heap.
+ #[cfg(target_os = "horizon")]
+-pub const MAX_SIMULATION_DISTANCE: i32 = 12;
++pub const MAX_SIMULATION_DISTANCE: i32 = 24;
+ /// Clouds' default reach in chunks: vanilla's 128.
+ #[cfg(not(target_os = "horizon"))]
+ pub const DEFAULT_CLOUD_RANGE: i32 = 128;
+@@ -110,6 +110,16 @@ pub const DEFAULT_CLOUD_RANGE: i32 = 128;
+ /// goes to 128.
+ #[cfg(target_os = "horizon")]
+ pub const DEFAULT_CLOUD_RANGE: i32 = 32;
++/// The distances a new install starts with: vanilla's 12 each, and on the Switch 2 10 and 8,
++/// where the CPU sets the frame rate (the chunks drawn and ticked cost it).
++#[cfg(not(target_os = "horizon"))]
++pub const DEFAULT_RENDER_DISTANCE: i32 = 12;
++#[cfg(target_os = "horizon")]
++pub const DEFAULT_RENDER_DISTANCE: i32 = 10;
++#[cfg(not(target_os = "horizon"))]
++pub const DEFAULT_SIMULATION_DISTANCE: i32 = 12;
++#[cfg(target_os = "horizon")]
++pub const DEFAULT_SIMULATION_DISTANCE: i32 = 8;
+ /// Cutout Leaves' default: vanilla's on (see-through leaves).
+ #[cfg(not(target_os = "horizon"))]
+ pub const DEFAULT_CUTOUT_LEAVES: bool = true;
+@@ -123,7 +133,7 @@ pub const DEFAULT_MENU_BLUR: i32 = 5;
+ /// On the Switch, 0: blurring the world behind a menu took 5-6 passes and up to 15-18 ms of a
+ /// frame on the Switch's GPU (RUN 44, Hypixel). The menu still goes to 10.
+ #[cfg(target_os = "horizon")]
+-pub const DEFAULT_MENU_BLUR: i32 = 0;
++pub const DEFAULT_MENU_BLUR: i32 = 2;
+ const INACTIVITY: &[&str] = &["minimized", "afk"];
+ const CLOUDS: &[&str] = &["false", "fast", "true"];
+ const MAIN_HAND: &[&str] = &["left", "right"];
+@@ -196,8 +206,8 @@ static TABLE: LazyLock<Vec<Def>> = LazyLock::new(|| {
+         b("reducedDebugInfo", false),
+         def("renderClouds", O(Clouds), V::Int(2)),
+         i("cloudRange", 2, 128, DEFAULT_CLOUD_RANGE),
+-        i("renderDistance", 2, MAX_RENDER_DISTANCE, 12),
+-        i("simulationDistance", 5, MAX_SIMULATION_DISTANCE, 12),
++        i("renderDistance", 2, MAX_RENDER_DISTANCE, DEFAULT_RENDER_DISTANCE),
++        i("simulationDistance", 5, MAX_SIMULATION_DISTANCE, DEFAULT_SIMULATION_DISTANCE),
+         u("screenEffectScale", 1.0),
+         def("soundDevice", O(AnyStr), V::Str(String::new())),
+         b("vignette", true),
+diff --git a/crates/horizon-client-render/src/sprites.rs b/crates/horizon-client-render/src/sprites.rs
+index b3b17f0..090e1ca 100644
+--- a/crates/horizon-client-render/src/sprites.rs
++++ b/crates/horizon-client-render/src/sprites.rs
+@@ -92,13 +92,29 @@ impl SpriteAnimation {
+         let pick = |i: u32, extent: u32, along: u32| {
+             u64::from(i) * side / u64::from(extent) * u64::from(along) / side
+         };
+-        let mut out = Vec::with_capacity(width as usize * height as usize * 4);
+-        for y in 0..height {
+-            let row = pick(y, height, fh) * u64::from(fw);
+-            for x in 0..width {
+-                let offset = ((row + pick(x, width, fw)) * 4) as usize;
+-                out.extend_from_slice(&source[offset..offset + 4]);
++        // The same nearest picks as before, with the column of each output pixel worked out
++        // once instead of for every row (it took three 64-bit divisions per pixel, a quarter of
++        // the render thread's time on the Switch), and a row that picks the same source row as
++        // the one before copied as a whole.
++        let columns: Vec<usize> = (0..width).map(|x| pick(x, width, fw) as usize * 4).collect();
++        let row_bytes = width as usize * 4;
++        let mut out = vec![0u8; row_bytes * height as usize];
++        let mut previous: Option<(u64, usize)> = None;
++        for y in 0..height as usize {
++            let row = pick(y as u32, height, fh) * u64::from(fw);
++            let at = y * row_bytes;
++            if let Some((same, from)) = previous
++                && same == row
++            {
++                out.copy_within(from..from + row_bytes, at);
++                continue;
++            }
++            let base = row as usize * 4;
++            for (x, column) in columns.iter().enumerate() {
++                let offset = base + column;
++                out[at + x * 4..at + x * 4 + 4].copy_from_slice(&source[offset..offset + 4]);
+             }
++            previous = Some((row, at));
+         }
+         out
+     }
+diff --git a/crates/horizon-client/Cargo.toml b/crates/horizon-client/Cargo.toml
+index 0c867fd..01a317d 100644
+--- a/crates/horizon-client/Cargo.toml
++++ b/crates/horizon-client/Cargo.toml
+@@ -188,6 +188,8 @@ windows-segment-heap = []
+ # Switch: horizon-nx's allocator (caches in front of newlib's malloc, and the top-down region) as
+ # the global allocator.
+ nx-allocator = ["horizon-nx/top_down_alloc"]
++# Switch 2: links OunceVK through horizon-nx without the NVK-only top-down allocator.
++nx2-vulkan = ["horizon-nx/vulkan"]
+ 
+ [[test]]
+ name = "it"
+diff --git a/crates/horizon-client/src/game.rs b/crates/horizon-client/src/game.rs
+index 6d33789..671a866 100644
+--- a/crates/horizon-client/src/game.rs
++++ b/crates/horizon-client/src/game.rs
+@@ -1099,6 +1099,8 @@ struct Game<'a> {
+     regrab_on_refocus: bool,
+     /// Only the local player owning keyboard and mouse changes the native pointer.
+     keyboard_mouse: bool,
++    /// When a mouse or finger last moved the cursor (the Switch draws its own cursor for it).
++    pointer_seen: Option<std::time::Instant>,
+     /// Offscreen rendering into a visible splitscreen window still accepts native input.
+     split_window: bool,
+     /// This view's corner in its shared window; cursor warps include the offset.
+@@ -10551,6 +10553,7 @@ impl<'a> Game<'a> {
+             capture_mode: None,
+             regrab_on_refocus: false,
+             keyboard_mouse: true,
++            pointer_seen: None,
+             split_window: false,
+             view_at: [0, 0],
+             split_hud: Default::default(),
+diff --git a/crates/horizon-client/src/game/interface/pad_menu.rs b/crates/horizon-client/src/game/interface/pad_menu.rs
+index 2884cce..1404ba1 100644
+--- a/crates/horizon-client/src/game/interface/pad_menu.rs
++++ b/crates/horizon-client/src/game/interface/pad_menu.rs
+@@ -2319,6 +2319,29 @@ impl Game<'_> {
+             ui.finish();
+             return;
+         }
++        // Switch: there is no system pointer, so a mouse (the Joy-Con's) or a finger gets a
++        // cursor drawn at its position in every menu.
++        #[cfg(target_os = "horizon")]
++        if self.keyboard_mouse
++            && !self.captured
++            && !self.pad.menu.keyboard
++            && self
++                .pointer_seen
++                .is_some_and(|t| t.elapsed() < std::time::Duration::from_secs(20))
++        {
++            use horizon_client::pad_cursor;
++            let (left, top) = pad_cursor::origin(self.cursor);
++            batch.sprite_scaled(
++                &self.gui.atlas,
++                pad_cursor::SPRITE,
++                left,
++                top,
++                pad_cursor::DRAWN,
++                pad_cursor::DRAWN,
++                u32::MAX,
++            );
++            return;
++        }
+         if !self.pad.in_use && !self.pad.menu.keyboard {
+             return;
+         }
+diff --git a/crates/horizon-client/src/game/interface/pad_menu/keys.rs b/crates/horizon-client/src/game/interface/pad_menu/keys.rs
+index b96fc06..8f06b5a 100644
+--- a/crates/horizon-client/src/game/interface/pad_menu/keys.rs
++++ b/crates/horizon-client/src/game/interface/pad_menu/keys.rs
+@@ -266,6 +266,10 @@ impl Game<'_> {
+         event_loop: &dyn EventLoopCtl,
+         event: &WindowEvent,
+     ) {
++        #[cfg(target_os = "horizon")]
++        if matches!(event, WindowEvent::CursorMoved { .. }) {
++            self.pointer_seen = Some(std::time::Instant::now());
++        }
+         if self.pad.menu.synthetic {
+             return;
+         }
+@@ -276,7 +280,11 @@ impl Game<'_> {
+                 self.pad.menu.real_pointer != Some(*position) && !self.pad_radial_captures()
+             }
+             WindowEvent::KeyboardInput { event, .. } => event.state == ElementState::Pressed,
+-            WindowEvent::MouseInput { state, .. } => *state == ElementState::Pressed,
++            // On the Switch the Joy-Con's click is also a controller button: it must not
++            // take the pad away and give it back with every click.
++            WindowEvent::MouseInput { state, .. } => {
++                *state == ElementState::Pressed && !cfg!(target_os = "horizon")
++            }
+             WindowEvent::MouseWheel { .. } => true,
+             _ => false,
+         };
+diff --git a/crates/horizon-client/src/game/interface/play_input.rs b/crates/horizon-client/src/game/interface/play_input.rs
+index 9f0fa37..6d16f99 100644
+--- a/crates/horizon-client/src/game/interface/play_input.rs
++++ b/crates/horizon-client/src/game/interface/play_input.rs
+@@ -493,6 +493,10 @@ impl Game<'_> {
+     /// The keyboard or mouse acted in play (a key or button pressed): it has control again, though
+     /// only moving the mouse takes a pad out of use.
+     pub(super) fn input_keyboard_used(&mut self) {
++        // On the Switch the Joy-Con's buttons also arrive as mouse buttons: not a keyboard.
++        if cfg!(target_os = "horizon") {
++            return;
++        }
+         self.pad.keyboard_took_over = true;
+     }
+ 
+diff --git a/crates/horizon-client/src/game/interface/scoreboard/mod.rs b/crates/horizon-client/src/game/interface/scoreboard/mod.rs
+index b36ad08..1296f9d 100644
+--- a/crates/horizon-client/src/game/interface/scoreboard/mod.rs
++++ b/crates/horizon-client/src/game/interface/scoreboard/mod.rs
+@@ -711,7 +711,7 @@ impl Game<'_> {
+             };
+         }
+         // One pass over the mobs, not one per mob.
+-        let tame_owners: HashMap<u32, [i32; 4]> = self
++        let tame_owners: horizon_client::fast_hash::FxHashMap<u32, [i32; 4]> = self
+             .mobs
+             .iter()
+             .filter_map(|m| Some((m.id, tame_owner(m)?)))
+@@ -721,11 +721,11 @@ impl Game<'_> {
+         // are such texts are read once, and an entity none of them names, with no tame owner,
+         // has no team: the answer `team_with_owner` gives, without formatting its name.
+         let members: Vec<&str> = self.score.board.team_members().collect();
+-        let uuids: std::collections::HashSet<[i32; 4]> = members
++        let uuids: horizon_client::fast_hash::FxHashSet<[i32; 4]> = members
+             .iter()
+             .filter_map(|m| uuid_from_text(m).filter(|u| uuid_text(*u) == *m))
+             .collect();
+-        let names: std::collections::HashSet<&str> = members.into_iter().collect();
++        let names: horizon_client::fast_hash::FxHashSet<&str> = members.into_iter().collect();
+         horizon_client::mobs::Teams {
+             player: self.player_team(),
+             mobs: self
+diff --git a/crates/horizon-client/src/game/runtime/window_handler.rs b/crates/horizon-client/src/game/runtime/window_handler.rs
+index 3e4c252..68da7df 100644
+--- a/crates/horizon-client/src/game/runtime/window_handler.rs
++++ b/crates/horizon-client/src/game/runtime/window_handler.rs
+@@ -208,6 +208,7 @@ impl Game<'_> {
+                 ..
+             }
+         ) && !self.input_made_pointer_event()
++            && !cfg!(target_os = "horizon")
+         {
+             self.pad.keyboard_took_over = true;
+         }
+@@ -499,7 +500,9 @@ impl ApplicationHandler for Game<'_> {
+             if self.pad_radial_captures() {
+                 return;
+             }
+-            if x != 0.0 || y != 0.0 {
++            // On the Switch the Joy-Con mouse is held with the controller: its motion is added
++            // to the sticks, not a reason to drop them.
++            if (x != 0.0 || y != 0.0) && !cfg!(target_os = "horizon") {
+                 self.pad_yield_input(event_loop);
+             }
+             // MouseHandler.onMove with the pointer grabbed; applied once per frame.
+diff --git a/crates/horizon-client/src/switch_update.rs b/crates/horizon-client/src/switch_update.rs
+index 47b06f6..8bab0ad 100644
+--- a/crates/horizon-client/src/switch_update.rs
++++ b/crates/horizon-client/src/switch_update.rs
+@@ -24,7 +24,7 @@ use sha2::{Digest, Sha256};
+ 
+ /// The only repository updates come from: this fork's, whose releases carry its fixes (an
+ /// upstream Switch release would replace them).
+-pub const REPO: &str = "KoHaku743/horizon-nx";
++pub const REPO: &str = "OverkillLabs3/horizon-nx2";
+ /// What a Switch release is tagged: `v<version>`, as `v0.1.0`.
+ const TAG_PREFIX: &str = "v";
+ /// `release.json`'s target.
+diff --git a/crates/horizon-client/src/title/draw.rs b/crates/horizon-client/src/title/draw.rs
+index 0e5799b..8aff3e9 100644
+--- a/crates/horizon-client/src/title/draw.rs
++++ b/crates/horizon-client/src/title/draw.rs
+@@ -153,18 +153,7 @@ impl Title {
+                         ];
+                     }
+                 }
+-                let mut version = format!("Horizon {} (Rust)", horizon_core::VANILLA_VERSION);
+-                // The Switch build names itself: what an update changes.
+-                if cfg!(target_os = "horizon") {
+-                    use crate::switch_update::{Version, current_version};
+-                    let release = match current_version() {
+-                        Version::DEVELOPMENT => {
+-                            lang::get_or("horizon.update.dev_build", "Switch dev build")
+-                        }
+-                        release => translate("horizon.update.version", "Switch %s", &[&release]),
+-                    };
+-                    version = format!("{version}, {release}");
+-                }
++                let version = format!("Horizon {} (Rust)", horizon_core::VANILLA_VERSION);
+                 batch.text(atlas, &version, 2.0, h - 10.0, u32::MAX, true);
+                 // A nightly names its build in the top-left corner, the one spot no button reaches at any GUI
+                 // scale, so screenshots and reports say which build they come from.
+diff --git a/crates/horizon-game/Cargo.toml b/crates/horizon-game/Cargo.toml
+index 6c14296..88b646f 100644
+--- a/crates/horizon-game/Cargo.toml
++++ b/crates/horizon-game/Cargo.toml
+@@ -35,6 +35,7 @@ rng-trace = ["horizon-client/rng-trace"]
+ system-allocator = ["horizon-client/system-allocator"]
+ # The Switch build: horizon-nx's allocator (packaging/switch/build.sh).
+ nx-allocator = ["horizon-client/nx-allocator"]
++nx2-vulkan = ["horizon-client/nx2-vulkan"]
+ alloc-census = ["horizon-client/alloc-census"]
+ alloc-count = ["horizon-client/alloc-count"]
+ windows-mimalloc = ["horizon-client/windows-mimalloc"]
+diff --git a/crates/horizon-nx/build.rs b/crates/horizon-nx/build.rs
+index ff752c9..07d589d 100644
+--- a/crates/horizon-nx/build.rs
++++ b/crates/horizon-nx/build.rs
+@@ -1,11 +1,25 @@
+ use std::path::PathBuf;
+ 
+ fn main() {
++    println!("cargo:rustc-check-cfg=cfg(switch2)");
++    if std::env::var_os("HORIZON_SWITCH2").is_some() {
++        println!("cargo:rustc-cfg=switch2");
++    }
+     let target_os = std::env::var("CARGO_CFG_TARGET_OS").unwrap_or_default();
+     if target_os == "horizon" {
+-        println!("cargo:rustc-link-search=native=/opt/devkitpro/libnx/lib");
+-        println!("cargo:rustc-link-search=native=/opt/devkitpro/portlibs/switch/lib");
+-        println!("cargo:rustc-link-search=native=/opt/devkitpro/devkitA64/aarch64-none-elf/lib/pic");
++        println!("cargo:rerun-if-env-changed=DEVKITPRO");
++        println!("cargo:rerun-if-env-changed=HORIZON_SWITCH2");
++        let dkp = std::env::var("DEVKITPRO").unwrap_or_else(|_| "/opt/devkitpro".into());
++        let switch2 = std::env::var_os("HORIZON_SWITCH2").is_some();
++        if switch2 {
++            // Switch 2: libounce's libnx and OunceVK come before the Switch 1 libraries.
++            println!("cargo:rustc-link-search=native={dkp}/libounce/lib");
++            println!("cargo:rustc-link-search=native={dkp}/portlibs/switch2/lib");
++        } else {
++            println!("cargo:rustc-link-search=native={dkp}/libnx/lib");
++        }
++        println!("cargo:rustc-link-search=native={dkp}/portlibs/switch/lib");
++        println!("cargo:rustc-link-search=native={dkp}/devkitA64/aarch64-none-elf/lib/pic");
+         println!("cargo:rustc-link-search=native={}/pic", gcc_dir().display());
+         println!("cargo:rustc-link-lib=nx");
+         println!("cargo:rustc-link-lib=sysbase");
+@@ -22,7 +36,8 @@ fn main() {
+ /// toolchain has (16.1.0 when devkitPro's packages are current; devkitPro's Docker image can be
+ /// older), the newest if there are several.
+ fn gcc_dir() -> PathBuf {
+-    let root = PathBuf::from("/opt/devkitpro/devkitA64/lib/gcc/aarch64-none-elf");
++    let dkp = std::env::var("DEVKITPRO").unwrap_or_else(|_| "/opt/devkitpro".into());
++    let root = PathBuf::from(format!("{dkp}/devkitA64/lib/gcc/aarch64-none-elf"));
+     let version = |p: &PathBuf| -> Vec<u32> {
+         let name = p.file_name().and_then(|n| n.to_str()).unwrap_or("");
+         name.split('.').map(|part| part.parse().unwrap_or(0)).collect()
+@@ -47,6 +62,13 @@ fn gcc_dir() -> PathBuf {
+ /// portlibs.
+ fn link_nvk() {
+     println!("cargo:rerun-if-changed=build.rs");
++    if std::env::var_os("HORIZON_SWITCH2").is_some() {
++        // Switch 2: OunceVK (libvulkan.a in portlibs/switch2) is the Vulkan driver.
++        for name in ["vulkan", "z", "stdc++"] {
++            println!("cargo:rustc-link-lib={name}");
++        }
++        return;
++    }
+     println!("cargo:rerun-if-env-changed=HORIZON_NX_NVK_LIB");
+     let dir = match std::env::var_os("HORIZON_NX_NVK_LIB") {
+         Some(dir) => PathBuf::from(dir),
+diff --git a/crates/horizon-nx/src/boost.rs b/crates/horizon-nx/src/boost.rs
+index 94c2626..70f8b77 100644
+--- a/crates/horizon-nx/src/boost.rs
++++ b/crates/horizon-nx/src/boost.rs
+@@ -158,6 +158,10 @@ fn elapsed_ms() -> u64 {
+ /// it: a button still held from picking the world would, and the boost would flicker. A launch
+ /// boost still on (the world picked on the startup title) carries on as this one.
+ pub fn loading_world() {
++    // Switch 2: no apm or clkrst calls.
++    if cfg!(switch2) {
++        return;
++    }
+     if !ALLOWED.load(Ordering::Relaxed) || !WORLD_BOOST.load(Ordering::Relaxed) {
+         return;
+     }
+@@ -188,6 +192,10 @@ pub fn loading_world() {
+ /// button, a tilted stick or a finger on the touch screen ends the boost, so the menus get the GPU
+ /// back. While boosted for a world, it counts the iterations without a loading screen instead.
+ pub(crate) fn end_on_input() {
++    // Switch 2: no apm or clkrst calls.
++    if cfg!(switch2) {
++        return;
++    }
+     if !BOOSTED.load(Ordering::Relaxed) {
+         return;
+     }
+diff --git a/crates/horizon-nx/src/clocks.rs b/crates/horizon-nx/src/clocks.rs
+index 4d34161..c27a123 100644
+--- a/crates/horizon-nx/src/clocks.rs
++++ b/crates/horizon-nx/src/clocks.rs
+@@ -165,6 +165,10 @@ fn split_rate() -> u32 {
+ /// `split_rate`, set again within a second if the system puts its own back; otherwise the rate
+ /// from before comes back. Called every frame.
+ pub fn splitscreen_clocks(on: bool) {
++    // Switch 2: no apm or clkrst calls.
++    if cfg!(switch2) {
++        return;
++    }
+     let mut split = SPLIT.lock().unwrap_or_else(|e| e.into_inner());
+     if split.is_none() && !on {
+         return;
+@@ -258,6 +262,10 @@ pub fn splitscreen_clocks(on: bool) {
+ /// Logs whether the console is docked and both modes' configurations. From `start_from_env`, and
+ /// from `process_applet_messages` when the system says the operation or performance mode changed.
+ pub(crate) fn log_clocks(when: &str) {
++    // Switch 2: no apm or clkrst calls.
++    if cfg!(switch2) {
++        return;
++    }
+     if !is_application() {
+         return;
+     }
+diff --git a/crates/horizon-nx/src/compat.rs b/crates/horizon-nx/src/compat.rs
+index bec8226..7ca207d 100644
+--- a/crates/horizon-nx/src/compat.rs
++++ b/crates/horizon-nx/src/compat.rs
+@@ -93,7 +93,8 @@ pub(crate) fn thread_cores_from_env() {
+     }
+ }
+ 
+-static THREAD_LOGGING: CoreAtomicBool = CoreAtomicBool::new(true);
++// Off on the Switch 2: two SD card writes per thread, 360 threads in four minutes of play.
++static THREAD_LOGGING: CoreAtomicBool = CoreAtomicBool::new(!cfg!(switch2));
+ 
+ /// Whether each new thread writes its two `[Thread]` lines to `log.txt` (on by default). Each
+ /// line is a separate write to the SD card.
+@@ -726,7 +727,9 @@ pub mod horizon_stubs {
+     /// don't-care ideal pthread_create leaves, the kernel rejects it, `kern_k_thread.cpp`.)
+     const IDEAL_CORE_DONT_CARE: i32 = -1;
+     /// Cores 0-2. Core 3 belongs to the system; it is never chosen even if the process may use it.
+-    const APPLICATION_CORES: u64 = 0b0111;
++    const APPLICATION_CORES: u64 = if cfg!(switch2) { 0b11_1111 } else { 0b0111 };
++    /// How many cores `nth_core` cycles through.
++    const CORE_COUNT: u32 = if cfg!(switch2) { 6 } else { 4 };
+ 
+     unsafe extern "C" {
+         // libnx's wrappers are bare `svc` instructions; u64 masks keep the registers' upper
+@@ -754,7 +757,9 @@ pub mod horizon_stubs {
+     /// with the main thread: with cores 0-2, n = 0, 1, 2, 3 gives cores 1, 2, 0, 1.
+     fn nth_core(mask: u64, n: u32) -> i32 {
+         let cores = mask.count_ones().max(1);
+-        let order = (0u32..4).map(|i| (i + 1) % 4).filter(|&core| mask & (1u64 << core) != 0);
++        let order = (0u32..CORE_COUNT)
++            .map(|i| (i + 1) % CORE_COUNT)
++            .filter(|&core| mask & (1u64 << core) != 0);
+         order.cycle().nth((n % cores) as usize).unwrap_or(0) as i32
+     }
+ 
+diff --git a/crates/horizon-nx/src/lib.rs b/crates/horizon-nx/src/lib.rs
+index 590cd32..6f5054c 100644
+--- a/crates/horizon-nx/src/lib.rs
++++ b/crates/horizon-nx/src/lib.rs
+@@ -25,6 +25,8 @@ mod memory;
+ mod allocator;
+ #[cfg(all(target_os = "horizon", feature = "vulkan"))]
+ pub mod nvk_tune;
++#[cfg(all(target_os = "horizon", switch2, feature = "top_down_alloc"))]
++mod nx2_region;
+ #[cfg(target_os = "horizon")]
+ pub mod profiler;
+ #[cfg(target_os = "horizon")]
+@@ -166,16 +168,39 @@ pub fn init() {
+         #[cfg(feature = "top_down_alloc")]
+         allocator::configure_from_env();
+         // ZCULL direction for reversed depth, unless BEVY_HORIZON_ZCULL_DIR=less (nvk_tune.rs).
+-        #[cfg(feature = "vulkan")]
++        #[cfg(all(feature = "vulkan", not(switch2)))]
+         nvk_tune::configure_from_env();
+         // NVK's Switch WSI reads `bh_wsi_switch_image_count` (compat.rs) when it makes a
+         // swapchain; set it from the env before any surface exists.
+-        #[cfg(feature = "vulkan")]
++        #[cfg(all(feature = "vulkan", not(switch2)))]
+         compat::horizon_stubs::set_swapchain_images();
++        // Switch 2: the window presents at 60 Hz unless it asks for more. 120 fps at a 120 Hz
++        // refresh, 60 at 60 Hz. Variable refresh rate is on where the screen has it, so frame
++        // rates between 60 and 120 (a CPU-limited 90) pace evenly instead of juddering.
++        #[cfg(switch2)]
++        {
++            unsafe extern "C" {
++                fn nwindowGetDefault() -> *mut core::ffi::c_void;
++                fn nwindowSetFrameRates(
++                    nw: *mut core::ffi::c_void,
++                    fps_at_120hz: u32,
++                    fps_at_60hz: u32,
++                    vrr: bool,
++                ) -> u32;
++            }
++            let rc = unsafe { nwindowSetFrameRates(nwindowGetDefault(), 120, 60, true) };
++            crate::logging::write_log_line(format_args!(
++                "[Display] nwindowSetFrameRates(120, 60): result 0x{rc:x}"
++            ));
++        }
++        // Switch 2: no apm, clkrst or NVK knobs. Those are Switch 1 services and driver
++        // internals; the clock and boost code stays out of the Switch 2 build.
+         // The clocks into the log, and HORIZON_NX_GPU_CLOCKS's faster ones for a diagnostic run
+         // (clocks.rs), before the boost stands in for them.
++        #[cfg(not(switch2))]
+         clocks::start_from_env();
+         // The CPU boost for loading, ended once the player is in a world (boost.rs).
++        #[cfg(not(switch2))]
+         boost::start_from_env();
+     }
+ }
+diff --git a/crates/horizon-nx/src/lifecycle.rs b/crates/horizon-nx/src/lifecycle.rs
+index 3eb92ba..a0d51f6 100644
+--- a/crates/horizon-nx/src/lifecycle.rs
++++ b/crates/horizon-nx/src/lifecycle.rs
+@@ -2,10 +2,28 @@
+ mod ffi {
+     use core::ffi::{c_char, c_void};
+ 
++    /// libounce `SocketInitConfig` (`switch/runtime/devices/socket.h`).
++    #[cfg(switch2)]
++    #[repr(C)]
++    #[derive(Clone, Copy)]
++    pub struct SocketInitConfig {
++        pub tcp_tx_buf_size: u32,
++        pub tcp_rx_buf_size: u32,
++        pub tcp_tx_buf_max_size: u32,
++        pub tcp_rx_buf_max_size: u32,
++        pub udp_tx_buf_size: u32,
++        pub udp_rx_buf_size: u32,
++        pub sb_efficiency: u32,
++        pub num_bsd_sessions: u32,
++        pub bsd_service_type: u32,
++    }
++
+     unsafe extern "C" {
+         pub fn romfsMountSelf(name: *const c_char) -> u32;
+         pub fn romfsUnmount(name: *const c_char) -> u32;
+         pub fn socketInitialize(config: *const c_void) -> u32;
++        #[cfg(switch2)]
++        pub fn socketGetDefaultInitConfig() -> *const SocketInitConfig;
+         pub fn socketExit();
+         /// Doesn't wait: fails once no message is waiting.
+         pub fn appletGetMessage(message: *mut u32) -> u32;
+@@ -180,6 +198,29 @@ pub fn init_horizon_services() {
+             );
+         }
+ 
++        // Switch 2: bigger TCP buffers than libnx's defaults (32 and 64 KiB), so a chunk burst
++        // from a server (a join sends hundreds of chunks) is not paced by the socket buffers.
++        #[cfg(switch2)]
++        let socket_res = {
++            let mut config = *ffi::socketGetDefaultInitConfig();
++            config.tcp_tx_buf_size = 0x40000;
++            config.tcp_tx_buf_max_size = 0x80000;
++            config.tcp_rx_buf_size = 0x80000;
++            config.tcp_rx_buf_max_size = 0x100000;
++            let mut res = ffi::socketInitialize((&raw const config).cast());
++            crate::logging::write_log_line(format_args!(
++                "[Net] socketInitialize with 256 KiB send and 512 KiB receive buffers: result 0x{res:x}"
++            ));
++            if res != 0 {
++                // The console refused the larger buffers: libnx's own defaults, as before.
++                res = ffi::socketInitialize(core::ptr::null());
++                crate::logging::write_log_line(format_args!(
++                    "[Net] socketInitialize with the default buffers: result 0x{res:x}"
++                ));
++            }
++            res
++        };
++        #[cfg(not(switch2))]
+         let socket_res = ffi::socketInitialize(core::ptr::null());
+         if socket_res != 0 {
+             log::warn!("socketInitialize failed: {}", ResultCode(socket_res));
+diff --git a/crates/horizon-nx/src/memory.rs b/crates/horizon-nx/src/memory.rs
+index afa1e6f..82e8256 100644
+--- a/crates/horizon-nx/src/memory.rs
++++ b/crates/horizon-nx/src/memory.rs
+@@ -40,8 +40,24 @@ mod ffi {
+         pub static fake_heap_end: *mut u8;
+     }
+ 
++    // Switch 2: OunceVK has no top-down region, so the figures are zero.
++    #[cfg(all(feature = "vulkan", switch2))]
++    pub unsafe fn nouveau_horizon_region_stats(
++        size: *mut u64,
++        used: *mut u64,
++        peak: *mut u64,
++        gpu_fallbacks: *mut u64,
++    ) {
++        unsafe {
++            *size = 0;
++            *used = 0;
++            *peak = 0;
++            *gpu_fallbacks = 0;
++        }
++    }
++
+     // The top-down region's API (bevy-horizon's `patches/mesa-switch/`), in NVK.
+-    #[cfg(feature = "vulkan")]
++    #[cfg(all(feature = "vulkan", not(switch2)))]
+     unsafe extern "C" {
+         /// The region's extent and the bytes in its blocks, GPU and CPU, now and at the most,
+         /// and how many GPU blocks it couldn't place. Takes the region's lock; doesn't allocate.
+diff --git a/crates/horizon-nx/src/nx2_region.rs b/crates/horizon-nx/src/nx2_region.rs
+new file mode 100644
+index 0000000..c7763c9
+--- /dev/null
++++ b/crates/horizon-nx/src/nx2_region.rs
+@@ -0,0 +1,12 @@
++//! Switch 2: OunceVK has no top-down GPU region, so the allocator's region never places a block
++//! and every block comes from the heap (the TLSF heap and the caches in front of it).
++
++#[unsafe(no_mangle)]
++pub extern "C" fn nouveau_horizon_region_alloc(_align: usize, _size: usize) -> *mut u8 {
++    core::ptr::null_mut()
++}
++
++#[unsafe(no_mangle)]
++pub extern "C" fn nouveau_horizon_region_free(_ptr: *mut u8, _size: usize) -> bool {
++    false
++}
+diff --git a/crates/horizon-threads/src/lib.rs b/crates/horizon-threads/src/lib.rs
+index 0b33363..f7e5b99 100644
+--- a/crates/horizon-threads/src/lib.rs
++++ b/crates/horizon-threads/src/lib.rs
+@@ -42,11 +42,36 @@ use std::sync::{
+ pub fn worker_count() -> usize {
+     static COUNT: OnceLock<usize> = OnceLock::new();
+     *COUNT.get_or_init(|| {
+-        parse_worker_count(std::env::var("HORIZON_WORKER_THREADS").ok())
+-            .unwrap_or_else(|| std::thread::available_parallelism().map_or(1, |n| n.get()))
++        parse_worker_count(std::env::var("HORIZON_WORKER_THREADS").ok()).unwrap_or_else(|| {
++            // The Switch's std doesn't know its cores: ask the kernel which the process may use
++            // (Switch 2: six; a Switch 1 application: three).
++            #[cfg(target_os = "horizon")]
++            if let Some(cores) = process_cores() {
++                return cores;
++            }
++            std::thread::available_parallelism().map_or(1, |n| n.get())
++        })
+     })
+ }
+ 
++/// How many cores the Switch kernel lets this process use (`svcGetInfo` CoreMask), or `None`.
++#[cfg(target_os = "horizon")]
++fn process_cores() -> Option<usize> {
++    unsafe extern "C" {
++        fn svcGetInfo(out: *mut u64, id0: u32, handle: u32, id1: u64) -> u32;
++    }
++    /// libnx `CUR_PROCESS_HANDLE` and `InfoType_CoreMask`.
++    const CURRENT_PROCESS: u32 = 0xFFFF_8001;
++    const CORE_MASK: u32 = 0;
++    let mut mask = 0u64;
++    // SAFETY: writes one u64 to a local.
++    let rc = unsafe { svcGetInfo(&mut mask, CORE_MASK, CURRENT_PROCESS, 0) };
++    // Cores 0-5 at most (the Switch 2's six); core 3 is the system's on a Switch 1, which
++    // the process mask leaves out there.
++    let cores = (mask & 0b11_1111).count_ones() as usize;
++    (rc == 0 && cores > 0).then_some(cores)
++}
++
+ /// `HORIZON_SERIAL_TICK=all`: every [`par_chunks_mut`] keeps its chunks on the
+ /// calling thread, in order — the serial reference a parallel phase of the
+ /// tick is checked against, tick by tick (#8158).
+diff --git a/packaging/switch/cargo-patch.toml b/packaging/switch/cargo-patch.toml
+index 9880dd9..c318fc2 100644
+--- a/packaging/switch/cargo-patch.toml
++++ b/packaging/switch/cargo-patch.toml
+@@ -26,4 +26,4 @@ mio = { path = "../third_party/mio" }
+ 
+ # `-z notext`, as bevy-horizon's examples pass from their build.rs (text relocations are kept).
+ [target.aarch64-nintendo-horizon]
+-rustflags = ["-C", "link-arg=-z", "-C", "link-arg=notext"]
++rustflags = ["-C", "link-arg=-z", "-C", "link-arg=notext", "-C", "target-cpu=cortex-a78c"]
+diff --git a/third_party/wgpu-hal/src/vulkan/device.rs b/third_party/wgpu-hal/src/vulkan/device.rs
+index e180ded..7285d8b 100644
+--- a/third_party/wgpu-hal/src/vulkan/device.rs
++++ b/third_party/wgpu-hal/src/vulkan/device.rs
+@@ -71,6 +71,109 @@ fn horizon_rt_compression(desc: &crate::TextureDescriptor, size: u64) -> bool {
+     dedicated
+ }
+ 
++
++/// Switch: a pipeline cache that lives across runs, in `pipeline.cache` beside the NRO. The game
++/// passes no cache of its own, so every start compiled each shader again (about four seconds) and
++/// every new pipeline in play was compiled on the render thread. The driver checks the data's
++/// header and ignores a cache from another driver or GPU.
++#[cfg(target_os = "horizon")]
++mod nx_pipeline_cache {
++    use ash::vk;
++    use std::path::PathBuf;
++    use std::sync::{Mutex, PoisonError};
++    use std::time::{Duration, Instant};
++
++    struct State {
++        device: vk::Device,
++        cache: vk::PipelineCache,
++        path: Option<PathBuf>,
++        unsaved: u32,
++        last_save: Instant,
++    }
++
++    static STATE: Mutex<Option<State>> = Mutex::new(None);
++
++    fn path() -> Option<PathBuf> {
++        std::env::var_os("BEVY_ASSET_ROOT").map(|root| PathBuf::from(root).join("pipeline.cache"))
++    }
++
++    /// The cache for `device`, made (from the file, if there is one) the first time.
++    pub fn get(device: &ash::Device) -> vk::PipelineCache {
++        use ash::vk::Handle;
++        // `HORIZON_NX_PIPELINE_CACHE=0` in env.txt: no cache, as before it existed.
++        if std::env::var("HORIZON_NX_PIPELINE_CACHE").is_ok_and(|v| v.trim() == "0") {
++            return vk::PipelineCache::null();
++        }
++        let mut state = STATE.lock().unwrap_or_else(PoisonError::into_inner);
++        if let Some(s) = state.as_ref() {
++            if s.device.as_raw() == device.handle().as_raw() {
++                return s.cache;
++            }
++        }
++        let path = path();
++        let data = path.as_ref().and_then(|p| std::fs::read(p).ok());
++        let mut info = vk::PipelineCacheCreateInfo::default();
++        if let Some(data) = data.as_ref() {
++            info = info.initial_data(data);
++        }
++        let cache = unsafe { device.create_pipeline_cache(&info, None) }.ok();
++        // The same device again with data the driver refused: start empty.
++        let cache = cache.or_else(|| {
++            unsafe { device.create_pipeline_cache(&vk::PipelineCacheCreateInfo::default(), None) }
++                .ok()
++        });
++        match cache {
++            Some(cache) => {
++                log::info!(
++                    "Horizon renderer: pipeline cache started with {} bytes from {:?}",
++                    data.map_or(0, |d| d.len()),
++                    path
++                );
++                *state = Some(State {
++                    device: device.handle(),
++                    cache,
++                    path,
++                    unsaved: 0,
++                    last_save: Instant::now(),
++                });
++                cache
++            }
++            None => vk::PipelineCache::null(),
++        }
++    }
++
++    /// A pipeline was made with the cache: save it every 24 pipelines, or 30 seconds after the
++    /// last save, on a thread of its own so the render thread doesn't wait for the SD card.
++    pub fn created(device: &ash::Device) {
++        let (path, cache) = {
++            let mut state = STATE.lock().unwrap_or_else(PoisonError::into_inner);
++            let Some(s) = state.as_mut() else { return };
++            s.unsaved += 1;
++            if s.unsaved < 24 && s.last_save.elapsed() < Duration::from_secs(30) {
++                return;
++            }
++            s.unsaved = 0;
++            s.last_save = Instant::now();
++            match s.path.clone() {
++                Some(path) => (path, s.cache),
++                None => return,
++            }
++        };
++        let Ok(data) = (unsafe { device.get_pipeline_cache_data(cache) }) else {
++            return;
++        };
++        std::thread::Builder::new()
++            .name("pipeline-cache-save".into())
++            .spawn(move || {
++                let temporary = path.with_extension("cache.tmp");
++                if std::fs::write(&temporary, &data).is_ok() {
++                    let _ = std::fs::rename(&temporary, &path);
++                }
++            })
++            .ok();
++    }
++}
++
+ impl super::DeviceShared {
+     /// Set the name of `object` to `name`.
+     ///
+@@ -2231,10 +2334,16 @@ impl crate::Device for super::Device {
+                 .render_pass(raw_pass)
+         }];
+ 
+-        let pipeline_cache = desc
+-            .cache
+-            .map(|it| it.raw)
+-            .unwrap_or(vk::PipelineCache::null());
++        let pipeline_cache = desc.cache.map(|it| it.raw).unwrap_or_else(|| {
++            #[cfg(target_os = "horizon")]
++            {
++                nx_pipeline_cache::get(&self.shared.raw)
++            }
++            #[cfg(not(target_os = "horizon"))]
++            {
++                vk::PipelineCache::null()
++            }
++        });
+ 
+         let mut raw_vec = {
+             profiling::scope!("vkCreateGraphicsPipelines");
+@@ -2247,6 +2356,8 @@ impl crate::Device for super::Device {
+         };
+ 
+         let raw = raw_vec.pop().unwrap();
++        #[cfg(target_os = "horizon")]
++        nx_pipeline_cache::created(&self.shared.raw);
+         if let Some(label) = desc.label {
+             unsafe { self.shared.set_object_name(raw, label) };
+         }
+@@ -2314,10 +2425,16 @@ impl crate::Device for super::Device {
+                 .stage(compiled.create_info)
+         }];
+ 
+-        let pipeline_cache = desc
+-            .cache
+-            .map(|it| it.raw)
+-            .unwrap_or(vk::PipelineCache::null());
++        let pipeline_cache = desc.cache.map(|it| it.raw).unwrap_or_else(|| {
++            #[cfg(target_os = "horizon")]
++            {
++                nx_pipeline_cache::get(&self.shared.raw)
++            }
++            #[cfg(not(target_os = "horizon"))]
++            {
++                vk::PipelineCache::null()
++            }
++        });
+ 
+         let mut raw_vec = {
+             profiling::scope!("vkCreateComputePipelines");
+@@ -2330,6 +2447,8 @@ impl crate::Device for super::Device {
+         };
+ 
+         let raw = raw_vec.pop().unwrap();
++        #[cfg(target_os = "horizon")]
++        nx_pipeline_cache::created(&self.shared.raw);
+         if let Some(label) = desc.label {
+             unsafe { self.shared.set_object_name(raw, label) };
+         }
+diff --git a/third_party/winit/src/platform_impl/horizon/event_loop.rs b/third_party/winit/src/platform_impl/horizon/event_loop.rs
+index e2ce191..8e8fdde 100644
+--- a/third_party/winit/src/platform_impl/horizon/event_loop.rs
++++ b/third_party/winit/src/platform_impl/horizon/event_loop.rs
+@@ -11,6 +11,7 @@ use super::{DeviceId, MonitorHandle, PlatformSpecificEventLoopAttributes, Window
+ use crate::dpi::{PhysicalPosition, PhysicalSize};
+ use crate::error::EventLoopError;
+ use crate::event::{
++    DeviceEvent,
+     self, ElementState, MouseButton, MouseScrollDelta, StartCause, TouchPhase, WindowEvent,
+ };
+ use crate::event_loop::{self, ControlFlow, DeviceEvents};
+@@ -59,6 +60,12 @@ impl<T: 'static> EventLoop<T> {
+         let mut cursor: Option<PhysicalPosition<f64>> = None;
+         let mut button_down = false;
+         let mut closing = false;
++        #[cfg(target_os = "horizon")]
++        let mut mouse = joycon::JoyconMouse::new(size.width, size.height);
++        #[cfg(target_os = "horizon")]
++        let mut mouse_buttons = 0u32;
++        #[cfg(target_os = "horizon")]
++        let mut mouse_at: Option<(i32, i32)> = None;
+ 
+         loop {
+             handler(event::Event::NewEvents(cause), target);
+@@ -104,6 +111,66 @@ impl<T: 'static> EventLoop<T> {
+                 handler(event::Event::WindowEvent { window_id: id, event: pointer_event }, target);
+             }
+ 
++            // Switch 2: a Joy-Con slid on a surface is a mouse. The cursor follows it, the buttons
++            // click, and its movement also goes out as raw motion for looking around.
++            #[cfg(target_os = "horizon")]
++            {
++                let m = mouse.poll();
++                let device_id = event::DeviceId(DeviceId);
++                if m.active {
++                    if mouse_at != Some((m.x, m.y)) {
++                        mouse_at = Some((m.x, m.y));
++                        let position = PhysicalPosition::new(m.x as f64, m.y as f64);
++                        handler(
++                            event::Event::WindowEvent {
++                                window_id: id,
++                                event: WindowEvent::CursorMoved { device_id, position },
++                            },
++                            target,
++                        );
++                    }
++                    if m.dx != 0 || m.dy != 0 {
++                        handler(
++                            event::Event::DeviceEvent {
++                                device_id,
++                                event: DeviceEvent::MouseMotion { delta: (m.dx as f64, m.dy as f64) },
++                            },
++                            target,
++                        );
++                    }
++                    // The Joy-Con stick also reports as a scroll wheel; walking with it
++                    // must not cycle the hotbar, so it is not forwarded.
++                }
++                let buttons = if CURSOR_GRABBED.load(Ordering::Relaxed) { 0 } else { m.buttons };
++                let changed = buttons ^ mouse_buttons;
++                if changed != 0 {
++                    for (bit, button) in [
++                        (1u32, MouseButton::Left),
++                        (2, MouseButton::Right),
++                        (4, MouseButton::Middle),
++                    ] {
++                        if changed & bit != 0 {
++                            handler(
++                                event::Event::WindowEvent {
++                                    window_id: id,
++                                    event: WindowEvent::MouseInput {
++                                        device_id,
++                                        state: if buttons & bit != 0 {
++                                            ElementState::Pressed
++                                        } else {
++                                            ElementState::Released
++                                        },
++                                        button,
++                                    },
++                                },
++                                target,
++                            );
++                        }
++                    }
++                    mouse_buttons = buttons;
++                }
++            }
++
+             while let Ok(user) = self.user_events_receiver.try_recv() {
+                 handler(event::Event::UserEvent(user), target);
+             }
+@@ -229,6 +296,10 @@ fn pointer_events(
+     out
+ }
+ 
++/// The game has grabbed the cursor (it is playing): the Joy-Con's buttons then stay controller
++/// buttons and send no mouse clicks.
++pub(super) static CURSOR_GRABBED: AtomicBool = AtomicBool::new(false);
++
+ pub struct EventLoopProxy<T: 'static> {
+     user_events_sender: mpsc::Sender<T>,
+ }
+@@ -319,3 +390,78 @@ impl OwnedDisplayHandle {
+         Ok(rwh_06::HorizonDisplayHandle::new().into())
+     }
+ }
++
++
++/// Switch 2: the Joy-Con's mouse sensor, through libounce's `padPointer*`. It follows the
++/// Joy-Con that last moved on a surface. Opaque buffers hold libounce's structs; only the
++/// leading fields of `PadPointer` are read.
++#[cfg(target_os = "horizon")]
++mod joycon {
++    #[repr(C, align(8))]
++    struct Buf<const N: usize>([u8; N]);
++
++    unsafe extern "C" {
++        fn padInitializeWithMask(pad: *mut u8, mask: u64);
++        fn padUpdate(pad: *mut u8);
++        fn padPointerInitialize(pointer: *mut u8, width: i32, height: i32) -> u32;
++        fn padPointerUpdate(pointer: *mut u8, pad: *const u8);
++    }
++
++    /// libounce `PAD_ANY_ID_MASK`.
++    const ANY_ID_MASK: u64 = 0x1_0001_00FF;
++
++    #[derive(Clone, Copy, Default)]
++    pub struct Sample {
++        pub active: bool,
++        pub x: i32,
++        pub y: i32,
++        pub dx: i32,
++        pub dy: i32,
++        pub wheel: i32,
++        pub buttons: u32,
++    }
++
++    pub struct JoyconMouse {
++        pad: Box<Buf<256>>,
++        pointer: Box<Buf<1024>>,
++        ready: bool,
++    }
++
++    impl JoyconMouse {
++        pub fn new(width: u32, height: u32) -> Self {
++            let mut m = JoyconMouse {
++                pad: Box::new(Buf([0; 256])),
++                pointer: Box::new(Buf([0; 1024])),
++                ready: false,
++            };
++            unsafe {
++                padInitializeWithMask(m.pad.0.as_mut_ptr(), ANY_ID_MASK);
++                m.ready = padPointerInitialize(m.pointer.0.as_mut_ptr(), width as i32, height as i32) == 0;
++            }
++            m
++        }
++
++        pub fn poll(&mut self) -> Sample {
++            if !self.ready {
++                return Sample::default();
++            }
++            unsafe {
++                padUpdate(self.pad.0.as_mut_ptr());
++                padPointerUpdate(self.pointer.0.as_mut_ptr(), self.pad.0.as_ptr());
++            }
++            // libounce PadPointer: bool active; enum side; s32 x, y, delta_x, delta_y,
++            // wheel_delta_y; u32 buttons_cur, buttons_old.
++            let b = &self.pointer.0;
++            let i32_at = |o: usize| i32::from_le_bytes(b[o..o + 4].try_into().unwrap());
++            Sample {
++                active: b[0] != 0,
++                x: i32_at(8),
++                y: i32_at(12),
++                dx: i32_at(16),
++                dy: i32_at(20),
++                wheel: i32_at(24),
++                buttons: i32_at(28) as u32,
++            }
++        }
++    }
++}
+diff --git a/third_party/winit/src/platform_impl/horizon/mod.rs b/third_party/winit/src/platform_impl/horizon/mod.rs
+index 9125650..1b95e66 100644
+--- a/third_party/winit/src/platform_impl/horizon/mod.rs
++++ b/third_party/winit/src/platform_impl/horizon/mod.rs
+@@ -68,6 +68,48 @@ pub(crate) use crate::icon::NoIcon as PlatformIcon;
+ 
+ /// The screen: 1280x720 in handheld mode, 1920x1080 docked.
+ pub(crate) fn screen_size() -> PhysicalSize<u32> {
++    // Switch 2 (HORIZON_SWITCH2 at build time): the handheld panel is 1920x1080, as docked.
++    // `HORIZON_NX_RENDER_HEIGHT=720` in env.txt renders at 1280x720 instead, for more frames.
++    if option_env!("HORIZON_SWITCH2").is_some() {
++        unsafe extern "C" {
++            fn nwindowGetDefault() -> *mut std::ffi::c_void;
++            fn nwindowSetModeDimensions(
++                nw: *mut std::ffi::c_void,
++                handheld_width: u32,
++                handheld_height: u32,
++                docked_width: u32,
++                docked_height: u32,
++            ) -> u32;
++            fn nwindowGetDimensions(
++                nw: *mut std::ffi::c_void,
++                width: *mut u32,
++                height: *mut u32,
++            ) -> u32;
++        }
++        let (want_w, want_h) =
++            match std::env::var("HORIZON_NX_RENDER_HEIGHT").ok().as_deref().map(str::trim) {
++                Some("720") => (1280u32, 720u32),
++                _ => (1920, 1080),
++            };
++        // The window is 1280x720 until it is told otherwise, and a swapchain of another size is
++        // refused ("Invalid surface"). Set it once, before the first surface exists, and report
++        // the size the window really has, whatever the call said.
++        static SET: std::sync::Once = std::sync::Once::new();
++        SET.call_once(|| {
++            // SAFETY: libounce's default window; no buffers are registered yet.
++            unsafe {
++                nwindowSetModeDimensions(nwindowGetDefault(), want_w, want_h, want_w, want_h);
++            }
++        });
++        let (mut w, mut h) = (0u32, 0u32);
++        // SAFETY: two local u32s.
++        let rc = unsafe { nwindowGetDimensions(nwindowGetDefault(), &mut w, &mut h) };
++        return if rc == 0 && w > 0 && h > 0 {
++            PhysicalSize::new(w, h)
++        } else {
++            PhysicalSize::new(1280, 720)
++        };
++    }
+     if horizon_switch::Libnx::docked() {
+         PhysicalSize::new(1920, 1080)
+     } else {
+diff --git a/third_party/winit/src/platform_impl/horizon/window.rs b/third_party/winit/src/platform_impl/horizon/window.rs
+index 8fd8653..bec11b1 100644
+--- a/third_party/winit/src/platform_impl/horizon/window.rs
++++ b/third_party/winit/src/platform_impl/horizon/window.rs
+@@ -224,7 +224,9 @@ impl Window {
+             // SAFETY: a plain function of horizon-nx, which every Horizon program links.
+             unsafe { horizon_nx_entered_world() };
+         }
+-        let _ = mode;
++        // Mouse clicks are only for menus: in play the Joy-Con's buttons are the controller's.
++        super::event_loop::CURSOR_GRABBED
++            .store(mode != window::CursorGrabMode::None, Ordering::Relaxed);
+         Ok(())
+     }
+ 

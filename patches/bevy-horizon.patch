@@ -1,0 +1,101 @@
+diff --git a/.cargo/config.toml b/.cargo/config.toml
+index a5457e5..9c48fae 100644
+--- a/.cargo/config.toml
++++ b/.cargo/config.toml
+@@ -1,6 +1,6 @@
+ [env]
+ CC_aarch64_nintendo_horizon = "aarch64-none-elf-gcc"
+-CFLAGS_aarch64_nintendo_horizon = "-march=armv8-a+crc+crypto -mtune=cortex-a57 -mtp=soft -fPIE"
++CFLAGS_aarch64_nintendo_horizon = "-mcpu=cortex-a78c+crypto -mtp=soft -fPIE"
+ 
+ # std is built from source (-Z build-std) as its own Cargo workspace, which doesn't see the
+ # [patch] in our Cargo.toml, so it used to get crates.io's libc, whose Horizon types are the 3DS's.
+diff --git a/crates/bevy_horizon/build.rs b/crates/bevy_horizon/build.rs
+index f856c5e..65e94e8 100644
+--- a/crates/bevy_horizon/build.rs
++++ b/crates/bevy_horizon/build.rs
+@@ -1,12 +1,26 @@
+ use std::path::PathBuf;
+ 
+ fn main() {
++    println!("cargo:rustc-check-cfg=cfg(switch2)");
++    if std::env::var_os("HORIZON_SWITCH2").is_some() {
++        println!("cargo:rustc-cfg=switch2");
++    }
+     let target_os = std::env::var("CARGO_CFG_TARGET_OS").unwrap_or_default();
+     if target_os == "horizon" {
+-        println!("cargo:rustc-link-search=native=/opt/devkitpro/libnx/lib");
+-        println!("cargo:rustc-link-search=native=/opt/devkitpro/portlibs/switch/lib");
+-        println!("cargo:rustc-link-search=native=/opt/devkitpro/devkitA64/aarch64-none-elf/lib/pic");
+-        println!("cargo:rustc-link-search=native=/opt/devkitpro/devkitA64/lib/gcc/aarch64-none-elf/16.1.0/pic");
++        println!("cargo:rerun-if-env-changed=DEVKITPRO");
++        println!("cargo:rerun-if-env-changed=HORIZON_SWITCH2");
++        let dkp = std::env::var("DEVKITPRO").unwrap_or_else(|_| "/opt/devkitpro".into());
++        let switch2 = std::env::var_os("HORIZON_SWITCH2").is_some();
++        if switch2 {
++            // Switch 2: libounce's libnx and OunceVK come before the Switch 1 libraries.
++            println!("cargo:rustc-link-search=native={dkp}/libounce/lib");
++            println!("cargo:rustc-link-search=native={dkp}/portlibs/switch2/lib");
++        } else {
++            println!("cargo:rustc-link-search=native={dkp}/libnx/lib");
++        }
++        println!("cargo:rustc-link-search=native={dkp}/portlibs/switch/lib");
++        println!("cargo:rustc-link-search=native={dkp}/devkitA64/aarch64-none-elf/lib/pic");
++        println!("cargo:rustc-link-search=native={dkp}/devkitA64/lib/gcc/aarch64-none-elf/16.1.0/pic");
+         println!("cargo:rustc-link-lib=nx");
+         println!("cargo:rustc-link-lib=sysbase");
+         println!("cargo:rustc-link-lib=c");
+@@ -27,6 +41,13 @@ fn main() {
+ /// portlibs.
+ fn link_nvk() {
+     println!("cargo:rerun-if-changed=build.rs");
++    if std::env::var_os("HORIZON_SWITCH2").is_some() {
++        // Switch 2: OunceVK (libvulkan.a in portlibs/switch2) is the Vulkan driver.
++        for name in ["vulkan", "z", "stdc++"] {
++            println!("cargo:rustc-link-lib={name}");
++        }
++        return;
++    }
+     println!("cargo:rerun-if-env-changed=BEVY_HORIZON_NVK_LIB");
+     let dir = match std::env::var_os("BEVY_HORIZON_NVK_LIB") {
+         Some(dir) => PathBuf::from(dir),
+diff --git a/crates/bevy_horizon/src/lib.rs b/crates/bevy_horizon/src/lib.rs
+index 10ed8e7..46d22ac 100644
+--- a/crates/bevy_horizon/src/lib.rs
++++ b/crates/bevy_horizon/src/lib.rs
+@@ -51,6 +51,8 @@ extern crate bevy_mesh_018 as bevy_mesh;
+ #[cfg(feature = "render_0_18")]
+ extern crate bevy_render_018 as bevy_render;
+ 
++#[cfg(all(target_os = "horizon", switch2))]
++mod nx2_stubs;
+ pub mod compat;
+ pub mod display;
+ #[cfg(feature = "fps_overlay")]
+diff --git a/crates/bevy_horizon/src/nx2_stubs.rs b/crates/bevy_horizon/src/nx2_stubs.rs
+new file mode 100644
+index 0000000..38118ad
+--- /dev/null
++++ b/crates/bevy_horizon/src/nx2_stubs.rs
+@@ -0,0 +1,21 @@
++//! Switch 2: OunceVK has no NVK top-down region or tuning knobs, so these answer "nothing".
++
++#[unsafe(no_mangle)]
++pub unsafe extern "C" fn nouveau_horizon_region_stats(
++    size: *mut u64,
++    used: *mut u64,
++    peak: *mut u64,
++    gpu_fallbacks: *mut u64,
++) {
++    unsafe {
++        *size = 0;
++        *used = 0;
++        *peak = 0;
++        *gpu_fallbacks = 0;
++    }
++}
++
++#[unsafe(no_mangle)]
++pub extern "C" fn nouveau_horizon_tune(_knob: u32, _value: i32) -> bool {
++    false
++}

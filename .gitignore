@@ -1,0 +1,4 @@
+setup/target/
+setup/payload.zip
+*.nro
+*.elf
