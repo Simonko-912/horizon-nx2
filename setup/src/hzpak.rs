@@ -155,7 +155,7 @@ pub fn build(
         for entry in entries.flatten() {
             let name = entry.file_name().to_string_lossy().into_owned();
             if !name.contains('\n') && !recorded.contains(name.as_str()) {
-                lines.push_str(&format!("P {name}\n"));
+                lines.push_str(&format!("P {name}\nL \n"));
             }
         }
     }
