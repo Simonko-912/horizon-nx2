@@ -3,6 +3,7 @@
 //! file and folder, then a footer. Also writes the small folder the game checks the pack against:
 //! the top level's files, its folders (empty), and every file above 8 MiB, which the game reads
 //! from the folder.
+use std::collections::HashSet;
 use std::fs;
 use std::io::{BufWriter, Write};
 use std::path::{Path, PathBuf};
@@ -143,6 +144,26 @@ pub fn build(
         if !target.exists() {
             fs::copy(prepared.join(rel), &target).map_err(|e| e.to_string())?;
         }
+    }
+    // Extras put in the folder after packing (the skin's `minecraft/`) are not in the recorded
+    // top level, so the game would call the folder changed and read it whole instead of the
+    // pack - and the folder is only a stub. Notes in the changes file make them count: they are
+    // read from the folder, everything else still comes from the pack.
+    let recorded: HashSet<&str> = top.iter().map(|(n, _, _)| n.as_str()).collect();
+    let mut lines = String::new();
+    if let Ok(entries) = fs::read_dir(&resources) {
+        for entry in entries.flatten() {
+            let name = entry.file_name().to_string_lossy().into_owned();
+            if !name.contains('\n') && !recorded.contains(name.as_str()) {
+                lines.push_str(&format!("P {name}\n"));
+            }
+        }
+    }
+    let changes = horizon_dir.join("resources.hzpak.changed");
+    if lines.is_empty() {
+        let _ = fs::remove_file(&changes);
+    } else {
+        fs::write(&changes, &lines).map_err(|e| format!("{changes:?}: {e}"))?;
     }
     Ok((files, bytes))
 }
