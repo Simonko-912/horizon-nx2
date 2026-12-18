@@ -2,12 +2,12 @@
 
 **Minecraft: Java Edition 26.3 for the Nintendo Switch 2, as native homebrew with online play.**
 
-The source changes are in this repository and the setup program is on the [Releases](../../releases) page.
+The source changes are in this repository and the setup program is on the [Releases](https://github.com/OverkillLabs3/horizon-nx2/releases) page.
 
 <img src="assets/main-menu.jpg" alt="The main menu of Minecraft for Switch 2" width="960">
 
 ## How to play
-1. Download `horizon-nx2-0.1.0.zip` from the [Releases](../../releases) page, extract it, and run `horizon-nx2-setup-0.1.0.exe` on a Windows PC.
+1. Download `horizon-nx2-0.1.0.zip` from the [Releases](https://github.com/OverkillLabs3/horizon-nx2/releases) page, extract it, and run `horizon-nx2-setup-0.1.0.exe` on a Windows PC.
 2. Put the console's SD card in the PC and press **Sign in with Microsoft and start**. Enter the code shown in your browser and sign in with the account that owns **Minecraft: Java Edition**. The program downloads the game from Mojang, prepares it and writes it to the card (about 5 minutes on a fast connection).
 3. Put the card back in the console, hold **R** while starting any game to open the homebrew menu, and start **Minecraft**.
 
